@@ -1,4 +1,4 @@
-# Online Gömülü Linux Sistemleri - Geliştirme ve Programlama Kursu - Sık Sorulan Sorular
+# Online Gömülü Linux Sistemleri - Geliştirme ve Programlama - Yapay Zeka Destekli Kursu - Sık Sorulan Sorular
 
 ### Kursa katılabilmem için hangi düzeyde C bilgisine sahip olmalıyım?
 Kursumuz uygulamalı bir kurstur ve uygulamalarda C Programlama Dili kullanılmaktadır. Bu nedenle katılımcıların C Programlama Dilini biliyor olması gerekmektedir. C bilgisi yeteri kadar iyi olmayan kişiler kursumuza katılabilirler ancak bu durum onların uygulamalardan elde edecekleri verimi düşürebilecektir.
